@@ -2,7 +2,7 @@
 
 I am now a postdoc researcher at Aalborg University, Denmark. I turn experimental and operating data into models that help people understand, monitor and improve real systems.
 
-**What I work on:** digital twins and performance modelling, fault diagnosis and lifetime prediction, experimental design and data analysis, mainly for hydrogen and energy systems.
+**What I work on:** Data-driven and physics based digital twins and performance modelling, fault diagnosis and lifetime prediction using ML methods, experimental design and data analysis, mainly for hydrogen and energy systems.
 
 **Background:** PhD in Energy (Aalborg University, 2026) and performance engineer at Caterpillar R&D, where I developed control strategies for diesel after-treatment systems.
 
